@@ -1,0 +1,6 @@
+{
+  "name": "MHD Propulsion Simulator",
+  "description": "Interactive simulator and control console for Magnetohydrodynamic (MHD) marine propulsion, featuring real-time salinity compensation, acoustic bubble masking, and magnetic anomaly suppression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
